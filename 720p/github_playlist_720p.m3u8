@@ -1,0 +1,13 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:6
+#EXT-X-MEDIA-SEQUENCE:0
+#EXTINF:6.169578,
+https://raw.githubusercontent.com/workerstest32/392e00505ec97d5a/refs/heads/master/720p/segments/segment_000_9ace3c82bd.ts?_cb=1797221732
+#EXTINF:6.169567,
+https://raw.githubusercontent.com/workerstest32/392e00505ec97d5a/refs/heads/master/720p/segments/segment_001_9ace3c82bd.ts?_cb=1797221732
+#EXTINF:6.169578,
+https://raw.githubusercontent.com/workerstest32/392e00505ec97d5a/refs/heads/master/720p/segments/segment_002_9ace3c82bd.ts?_cb=1797221732
+#EXTINF:1.317467,
+https://raw.githubusercontent.com/workerstest32/392e00505ec97d5a/refs/heads/master/720p/segments/segment_003_9ace3c82bd.ts?_cb=1797221732
+#EXT-X-ENDLIST
